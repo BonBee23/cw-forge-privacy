@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー（CW FORGE for Chatwork）</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f6f8;
+      --surface: #fff;
+      --text: #20262e;
+      --secondary: #515c68;
+      --line: #d8dde4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #14181d;
+        --surface: #1e252d;
+        --text: #edf1f5;
+        --secondary: #b8c2ce;
+        --line: #48535f;
+      }
+    }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+    main {
+      box-sizing: border-box;
+      max-width: 54rem;
+      margin: 0 auto;
+      padding: clamp(1rem, 5vw, 3rem);
+    }
+    h1 { margin: 0 0 .5rem; font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.4; }
+    h2 { margin: 2rem 0 .75rem; font-size: 1.25rem; line-height: 1.4; }
+    .dates { color: var(--secondary); }
+    table {
+      width: 100%;
+      background: var(--surface);
+      border-collapse: collapse;
+      font-size: .95rem;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: clamp(.45rem, 2vw, .85rem);
+      text-align: left;
+      vertical-align: top;
+    }
+    th:first-child { width: 24%; }
+    ul { padding-inline-start: 1.4rem; }
+    li + li { margin-top: .75rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>プライバシーポリシー（CW FORGE for Chatwork）</h1>
+    <p class="dates">制定日　2026年12月18日<br>最終更新日　2026年12月26日</p>
+    <p>CW FORGE for Chatwork（以下「本拡張機能」）は、ブラウザ版 Chatwork でのメッセージの入力、送信前の確認、閲覧を支援します。Chatwork 株式会社とは関係のない非公式の拡張機能です。対象サイトは通常版（www.chatwork.com）と KDDI 版（kcw.kddi.ne.jp）です。</p>
+    <section>
+      <h2>扱う情報と保存先</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">保存先</th><th scope="col">情報と用途</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Chrome の同期ストレージ</th><td>機能のオン・オフ、テーマ、フォントの選択（端末のフォントを選んだ場合はそのフォント名）、サイズ、ブロックの色（インフォ・引用）、日時入力アシストの日付と時刻の書式、送信前プレビューの確認設定、Markdown 表示の設定を保存します。ルームの色分けにはルーム ID・色・ルーム名・Chatwork の版を、宛先グループにはグループ名・メンバーの名前とアカウント ID・Chatwork の版を使います。定型文には名前・本文・絵文字・色・対象ルーム・並び順・有効状態・ピン留めなどを保存します。Chrome で設定の同期が有効な場合、Google アカウント経由でほかの端末にも同期されます。</td></tr>
+          <tr><th scope="row">この端末の Chrome</th><td>利用者が設定した API トークンと、その持ち主のアカウント ID・名前、利用者が選んだ Chatwork の版を、認証とアカウントの照合に使います。メンバーのアカウント ID・名前・読みがなを宛先の検索に使います。添付のプレビュー対象形式と、取得した端末のフォント一覧（ファミリー名のみ）を保存します。ダークモード機能をオフにしたときに戻せるよう、Chatwork の元のテーマ設定も端末に保存します。</td></tr>
+          <tr><th scope="row">この端末の Chrome（マイメモ）</th><td>本文を、メモを書いたときの Chatwork のサイト・アカウント ID・ルーム ID・更新日時とともに保存します。Chatwork 上では、画面から読み取ったアカウント ID で表示を分けます。同じ Chrome プロファイルを使う人は、設定画面で全アカウントのメモを閲覧できます。メモは拡張機能では暗号化していません。アカウントごとに分ける前の版のメモは「アカウント不明」として残ります。</td></tr>
+          <tr><th scope="row">この端末の Chrome（一時領域・キャッシュ）</th><td>定型文の編集を設定タブに移すとき、下書きを拡張機能内で一時的に引き継ぎます。マイメモの表示をアカウントごとに分けるため、開いている Chatwork の画面とタブの識別子を、アカウント ID と一時的に関連付けます。この対応は Chrome を終了したり、拡張機能を無効化・再読み込み・更新したりすると消えます。Google Fonts を利用する場合、フォントデータを拡張機能内にキャッシュし、キャッシュの有効期間を 7 日間とします。</td></tr>
+          <tr><th scope="row">表示または操作中のみ</th><td>画面上のメッセージ、送信前の本文、返信・引用の関係、選択した添付ファイルを、表示・プレビュー・コピーなどに使います。コピーの操作に応じて、本文や引用に含まれる送信者名などをクリップボードに書き込みます。添付ファイルの中身は拡張機能のストレージに保存しません。</td></tr>
+        </tbody>
+      </table>
+      <p>ダークモードは、Chatwork のサイトがブラウザに保存するテーマ設定（ローカルストレージ）を読み書きします。機能設定やマイメモを書き出した場合は、利用者が指定した保存先にファイルが残ります。</p>
+    </section>
+    <section>
+      <h2>通信先と用途</h2>
+      <ul>
+        <li><strong>Chatwork API（api.chatwork.com）</strong>　登録した API トークンを HTTPS で送り、持ち主の確認や、ルーム・メンバー・コンタクトの取得に使います。取得した情報は、宛先候補やルーム・メンバーの選択などに使います。</li>
+        <li><strong>添付ファイルの取得</strong>　利用者がプレビューを開くと、現在の Chatwork のサイトの添付取得用パス（/gateway/download_file.php）に添付ファイルの ID を送ります。同じサイトへの要求にはログイン用の Cookie を使用します。Chatwork が転送を指定した場合は、指定された転送先にも通信します。通常の転送先は appdata.chatwork.com です。元のサイトと異なる転送先には Cookie を送りません。取得の際に閲覧ページの URL を参照元として送りません。転送先には IP アドレスなど通信に伴う情報と、転送先の URL に含まれる情報が伝わります。最終応答が appdata.chatwork.com または元のサイトの添付取得用パスから返った場合だけ、添付の中身を読み、ブラウザ内の隔離ページで処理します。</li>
+        <li><strong>Google Fonts（fonts.googleapis.com、fonts.gstatic.com）</strong>　利用者が Chrome で許可し、フォント変更で Google Fonts の書体を選んだときに、フォントの情報とファイルを取得します。Google に伝わる情報は、選んだ書体や取得するファイルの指定、IP アドレスなど通信に伴う情報です。Cookie、参照元としての閲覧ページの URL、Chatwork のメッセージ・入力内容・アカウント情報、端末のフォント名はこの通信に含めません。取得する文字の範囲はあらかじめ決まっています。</li>
+      </ul>
+      <p>本拡張機能による利用者データの利用は、Chrome ウェブストアのユーザーデータ ポリシーの限定利用要件に従います。利用者データは、このポリシーに記載した機能の提供に使います。開発者のサーバーへの送信、広告、アクセス解析、利用状況の計測、データの販売、信用力の判定や融資への利用は行いません。</p>
+    </section>
+    <section>
+      <h2>確認と削除</h2>
+      <p>設定画面から API トークンを削除できます。トークンを削除するとアカウント名も消去します。次回登録時に照合するため、アカウント ID と Chatwork の版は端末に残ります。定型文、宛先グループ、ルームごとの色、読みがな、マイメモは設定画面から管理・削除できます。機能をオフにしても保存データは残ります。</p>
+      <p>拡張機能を無効にしたりアンインストールしたりする前に、テーマを変更した Chatwork のサイトを開き、本拡張機能の設定で「ダークモード」をオフにしてください。ダークモード機能をオフにすると、Chatwork のテーマ設定を元に戻します。拡張機能の無効化やアンインストールでは元に戻らないため、変更が残った場合は Chatwork のテーマ設定で切り替えてください。</p>
+      <p>端末のフォント一覧は設定画面の「読み込んだ一覧を消す」で削除できます。Google Fonts の許可を取り消すと、拡張機能内のフォントキャッシュを削除します。拡張機能をアンインストールすると、現在の Chrome プロファイルにある拡張機能の保存領域が削除されます。書き出したファイルやほかの端末のコピーは、保存先で管理してください。</p>
+    </section>
+    <section>
+      <h2>お問い合わせ</h2>
+      <!-- 掲載ページの URL が決まったら、以下の「掲載ページ」にリンクを設定する。 -->
+      <p id="store-support">Chrome ウェブストアの掲載ページのサポート欄からお問い合わせください。</p>
+    </section>
+  </main>
+</body>
+</html>
